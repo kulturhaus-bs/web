@@ -1,10 +1,63 @@
 {
+  "ethischeReflexionHerbst2026": {
+    "title": "Ethische Reflexion",
+    "description": "Vom 19. Oktober bis zum 29. November 2026 fand die mehrwöchige Seminarreihe „Ethische Reflexion“ für Studierende und junge Erwachsene statt – gemeinsam mit Partnervereinen aus Hannover und Osnabrück. In mehr als 40 Stunden Seminar setzten sich die Teilnehmenden intensiv mit ethischen und menschlichen Werten auseinander: mit Verantwortung, Respekt, Toleranz, Hilfsbereitschaft und der Frage, was ein gutes Zusammenleben ausmacht.\n\nDen Abschluss bildete am 29. November von 19:00 bis 21:00 Uhr ein gemeinsamer Abend. Die Gruppen aus Braunschweig, Hannover und Osnabrück trafen sich jeweils vor Ort und traten zeitgleich online in einem Kahoot-Wissensquiz zu den Seminarinhalten gegeneinander an. Aus Braunschweig nahmen zehn Studierende und junge Erwachsene teil – zwei von ihnen schafften es unter die besten zehn. Bei Pizza, Döner und Hamburgern klang der Abend gemeinsam aus.\n\nDie Seminarreihe bot einen wertvollen Rahmen, um persönliche und gesellschaftliche Werte zu reflektieren und im Alltag bewusster zu leben. Das Quiz sorgte für einen motivierenden Abschluss, und die Zusammenarbeit mit den Partnervereinen stärkte den Austausch über Stadtgrenzen hinweg.",
+    "date": "19. Oktober – 29. November 2026 | Abschluss: 29. November, 19:00–21:00 Uhr",
+    "sortDate": "2026-11-29",
+    "images": [
+      "images/jugendabteilung/ethische-reflexion-herbst-2026/01-kahoot-quiz.jpg",
+      "images/jugendabteilung/flyer/ethische-reflexion-herbst-2026.png"
+    ],
+    "flyer": "images/jugendabteilung/flyer/ethische-reflexion-herbst-2026.png"
+  },
+  "paintballNiederlandeNovember2026": {
+    "title": "Paintball-Abenteuer in den Niederlanden",
+    "description": "Am 7. November 2026 fand von 09:00 bis 17:00 Uhr ein Freizeit- und Begegnungstag für Studierende und junge Erwachsene statt, den das Braunschweiger Kultur- und Bildungshaus e. V. gemeinsam mit zwei Partnervereinen aus Hannover und Osnabrück organisierte. Insgesamt nahmen 40 Personen aus den drei Städten teil, davon fünf aus dem Braunschweiger Kulturhaus.\n\nZunächst fuhr die Gruppe zu einer Paintballanlage an der niederländischen Grenze, wo die Teilnehmenden in verschiedenen Teams gegeneinander antraten. Anschließend ging es nach Osnabrück: Beim gemeinsamen Besuch eines Fischfests gab es unter anderem Fisch- und Köftebrötchen, bevor ein kurzer Rundgang durch die Stadt den Tag abschloss. Ehrenamtliche der beteiligten Vereine unterstützten bei Organisation, Koordination und Ablauf.\n\nDer Ausflug verband sportliche Aktivität, Freizeit und sozialen Austausch in einer lockeren, gemeinschaftlichen Atmosphäre. Die Teilnehmenden knüpften neue Kontakte und vertieften bestehende Beziehungen; zugleich stärkte der Tag die Zusammenarbeit zwischen den Vereinen aus Braunschweig, Hannover und Osnabrück und schuf eine gute Grundlage für weitere gemeinsame Angebote.",
+    "date": "7. November 2026 | 09:00–17:00 Uhr",
+    "sortDate": "2026-11-07",
+    "images": [
+      "images/jugendabteilung/paintball-niederlande-november-2026/01-gruppenfoto-zensiert.jpg",
+      "images/jugendabteilung/paintball-niederlande-november-2026/02-team-zensiert.jpg",
+      "images/jugendabteilung/paintball-niederlande-november-2026/03-team-zensiert.jpg",
+      "images/jugendabteilung/paintball-niederlande-november-2026/04-team-zensiert.jpg",
+      "images/jugendabteilung/flyer/paintball-niederlande-november-2026.png"
+    ],
+    "flyer": "images/jugendabteilung/flyer/paintball-niederlande-november-2026.png"
+  },
+  "universitaetLasertagNovember2026": {
+    "title": "Universität Lasertag",
+    "description": "Am 1. November 2026 fand von 20:00 bis 22:00 Uhr in Braunschweig die Universitätsaktivität „Lasertag“ statt. Zehn Studierende nahmen daran teil – direkt im Anschluss an das zweitägige Lese- und Workshopprogramm vom 31. Oktober und 1. November 2026.\n\nNach den intensiven Lese-, Diskussions- und Workshopphasen stand der Abend bewusst im Zeichen von Erholung und Gemeinschaft. Bei der gemeinsamen Aktivität und in persönlichen Gesprächen konnten die Teilnehmenden abschalten, Eindrücke aus dem Programm informell austauschen und die neu entstandenen Kontakte vertiefen. Ehrenamtliche des Braunschweiger Kultur- und Bildungshauses e. V. übernahmen Vorbereitung, Koordination und Betreuung.\n\nDer Abend bildete einen gelungenen Abschluss des Bildungsprogramms: Er bot einen wichtigen Ausgleich zu den inhaltlich anspruchsvollen Einheiten, stärkte Zusammenhalt und gegenseitiges Vertrauen in der Gruppe und schuf eine gute Grundlage für weitere gemeinsame Bildungs-, Lese- und Freizeitangebote.",
+    "date": "1. November 2026 | 20:00–22:00 Uhr",
+    "sortDate": "2026-11-01",
+    "images": [
+      "images/jugendabteilung/universitaet-lasertag-november-2026/01-gruppenfoto-zensiert.jpg",
+      "images/jugendabteilung/flyer/universitaet-lasertag-november-2026.png"
+    ],
+    "flyer": "images/jugendabteilung/flyer/universitaet-lasertag-november-2026.png"
+  },
+  "phaenoAusflug": {
+    "title": "Ausflug ins phaeno Wolfsburg",
+    "description": "Am 28. November 2026 machten sich 14 Junioren unseres Vereins auf den Weg nach Wolfsburg, um von 10:00 bis 17:00 Uhr das phaeno zu erkunden. Schon die gemeinsame Zugfahrt sorgte für gute Stimmung und Vorfreude auf einen spannenden Tag.\n\nIm Science Center konnten die Kinder an zahlreichen Mitmach-Stationen selbst ausprobieren, wie Naturwissenschaft und Technik funktionieren. Ob beim Tüfteln an Experimentiertischen, beim Staunen über physikalische Phänomene oder an den beeindruckenden Ausstellungsstücken – überall gab es etwas zu entdecken. In kleinen Gruppen tauschten sich die Teilnehmenden aus, stellten Fragen und lösten Aufgaben gemeinsam.\n\nZum Abschluss ließ die Gruppe den erlebnisreichen Tag bei einem gemeinsamen Döner-Essen ausklingen. Der Ausflug verband Lernen, Neugier und Gemeinschaft auf schöne Weise und hat gezeigt, wie viel Spaß Wissenschaft machen kann.",
+    "date": "28. November 2026 | 10:00–17:00 Uhr",
+    "sortDate": "2026-11-28",
+    "images": [
+      "images/jugendabteilung/phaeno-ausflug/01-experimentieren-zensiert.jpg",
+      "images/jugendabteilung/phaeno-ausflug/02-ausstellung-zensiert.jpg",
+      "images/jugendabteilung/phaeno-ausflug/03-flipper-zensiert.jpg",
+      "images/jugendabteilung/phaeno-ausflug/04-zugfahrt-zensiert.jpg",
+      "images/jugendabteilung/phaeno-ausflug/05-zugfahrt-zensiert.jpg",
+      "images/jugendabteilung/flyer/phaeno-ausflug.png"
+    ],
+    "flyer": "images/jugendabteilung/flyer/phaeno-ausflug.png"
+  },
   "universitaetLeseprogrammWorkshopOktober2026": {
     "title": "Universität Leseprogramm und Workshop",
     "description": "Am 31. Oktober 2026 fand von 09:00 bis 21:00 Uhr in Braunschweig das ganztägige „Universität Leseprogramm und Workshop“ statt. Zehn Personen nahmen an dem Bildungsangebot teil, das gemeinsames Lesen, Diskussionen und Workshops zu menschlichen und gesellschaftlichen Werten miteinander verband.\n\nAnhand ausgewählter Texte beschäftigte sich die Gruppe intensiv mit Demokratie, Toleranz, gegenseitigem Respekt und gesellschaftlicher Verantwortung. In offenen Gesprächs- und Workshoprunden konnten die Teilnehmenden eigene Gedanken einbringen, unterschiedliche Sichtweisen kennenlernen und die Inhalte gemeinsam reflektieren. Ehrenamtliche begleiteten die Einheiten und sorgten für eine respektvolle Gesprächsatmosphäre.\n\nEin gemeinsames Frühstück, weitere Pausen und das abschließende Abendessen boten zusätzlichen Raum für persönlichen Austausch. Die Verbindung aus Lektüre, kritischer Diskussion und gemeinschaftlichem Beisammensein förderte die Meinungsbildung, das gegenseitige Verständnis und die nachhaltige Auseinandersetzung mit demokratischen Werten.",
     "date": "31. Oktober 2026 | 09:00–21:00 Uhr",
     "sortDate": "2026-10-31",
     "images": [
+      "images/jugendabteilung/universitaet-leseprogramm-workshop-oktober-2026/01-gemeinsames-lesen.jpg",
+      "images/jugendabteilung/universitaet-leseprogramm-workshop-oktober-2026/02-gemeinsames-fruehstueck.jpg",
       "images/jugendabteilung/flyer/universitaet-leseprogramm-workshop-oktober-2026.png"
     ],
     "flyer": "images/jugendabteilung/flyer/universitaet-leseprogramm-workshop-oktober-2026.png"
@@ -15,6 +68,13 @@
     "date": "31. Oktober 2026 | 15:00–19:00 Uhr",
     "sortDate": "2026-10-31",
     "images": [
+      "images/jugendabteilung/fussballturnier-chicken-oktober-2026/01-gruppenfoto-zensiert.jpg",
+      "images/jugendabteilung/fussballturnier-chicken-oktober-2026/02-gruppenfoto-zensiert.jpg",
+      "images/jugendabteilung/fussballturnier-chicken-oktober-2026/03-spielszene-zensiert.jpg",
+      "images/jugendabteilung/fussballturnier-chicken-oktober-2026/04-spielfeld-zensiert.jpg",
+      "images/jugendabteilung/fussballturnier-chicken-oktober-2026/05-torschuss-zensiert.jpg",
+      "images/jugendabteilung/fussballturnier-chicken-oktober-2026/06-spielszene-zensiert.jpg",
+      "images/jugendabteilung/fussballturnier-chicken-oktober-2026/07-blick-durchs-tor-zensiert.jpg",
       "images/jugendabteilung/flyer/fussballturnier-chicken-oktober-2026.png"
     ],
     "flyer": "images/jugendabteilung/flyer/fussballturnier-chicken-oktober-2026.png"

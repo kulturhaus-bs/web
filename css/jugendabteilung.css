@@ -14,7 +14,7 @@
 .youth-nav-actions { display: flex; gap: 0.5rem; margin-left: auto; margin-right: 0.85rem; }
 .youth-nav-identity { text-decoration: none; }
 .youth-flyer-preview > div { display: flex; justify-content: center; }
-.youth-flyer-preview .youth-flyer { width: 100%; height: 22rem; object-fit: contain; background: #fff; }
+.youth-flyer-preview .youth-flyer { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: contain; }
 .youth-document-intro {
   max-width: 54rem;
   margin: 0 auto 3rem;
@@ -75,10 +75,6 @@
   font-size: 0.82rem;
   font-weight: 700;
   text-align: center;
-}
-@media (max-width: 380px) {
-  #mainNav.youth-main-nav .youth-site-brand { font-size: 0.62rem; }
-  #mainNav.youth-main-nav .youth-nav-logo { width: 28px; height: 28px; flex-basis: 28px; }
 }
 
 header.youth-masthead {
@@ -162,7 +158,19 @@ header.youth-masthead .masthead-heading {
     gap: 0.3rem;
   }
 
-  #mainNav.youth-main-nav .youth-nav-actions { gap: 0.25rem; margin-right: 0.35rem; }
+  /* Brand + Jugend logo on the first row, page buttons on their own row below */
+  #mainNav.youth-main-nav .youth-nav-container { flex-wrap: wrap; justify-content: space-between; }
+  #mainNav.youth-main-nav .youth-nav-actions {
+    order: 3;
+    flex: 0 0 100%;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.2rem 0 0.15rem;
+  }
+  #mainNav.youth-main-nav .youth-nav-identity { margin-left: auto; }
+
+  header.youth-masthead .masthead-heading,
+  .youth-subpage-masthead .masthead-heading { font-size: clamp(1.4rem, 7.5vw, 2.2rem); }
   #mainNav.youth-main-nav .youth-nav-actions .btn { padding: 0.25rem 0.35rem; font-size: 0.62rem; }
 
   #mainNav.youth-main-nav .youth-nav-logo {
@@ -438,4 +446,37 @@ header.youth-masthead .masthead-heading {
     width: 5rem;
     height: 3.5rem;
   }
+}
+
+/* Very small phones: must come after the 575px block so it wins */
+@media (max-width: 380px) {
+  #mainNav.youth-main-nav .youth-site-brand { font-size: 0.62rem; }
+  #mainNav.youth-main-nav .youth-site-logo { height: 34px; }
+  #mainNav.youth-main-nav .youth-nav-logo { width: 30px; height: 30px; flex-basis: 30px; }
+  #mainNav.youth-main-nav .youth-nav-label { font-size: 0.85rem; letter-spacing: 0.04em; }
+}
+
+/* Contact block: let the long e-mail address wrap inside its column on tablets */
+#contact h4 { overflow-wrap: anywhere; }
+
+/* Mobile timeline: date above the card, card uses almost the full width */
+#youth .youth-timeline-card h4 { overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 767.98px) {
+  #youth .youth-timeline-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #youth .youth-timeline-item-left::before,
+  #youth .youth-timeline-item-right::before { width: 1.5rem; }
+  #youth .youth-timeline-item-left .youth-timeline-date,
+  #youth .youth-timeline-item-right .youth-timeline-date {
+    position: static;
+    align-self: flex-start;
+    margin: 0 0 0.35rem 2.5rem;
+    transform: none;
+  }
+  #youth .youth-timeline-card { width: calc(100% - 2.5rem); }
+  #youth .youth-timeline-item-left .youth-timeline-card,
+  #youth .youth-timeline-item-right .youth-timeline-card { margin-left: 2.5rem; }
+  #youth .youth-timeline-card h4 { font-size: 1.1rem; }
 }
